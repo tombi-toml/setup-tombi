@@ -7,7 +7,7 @@ This action sets up [Tombi](https://github.com/tombi-toml/tombi) in your GitHub 
 ### Basic usage
 
 ```yaml
-- uses: tombi-toml/setup-tombi@v1.12.9
+- uses: tombi-toml/setup-tombi@v1.12.10
 ```
 
 This is the recommended form from `setup-tombi@v1.1.0` onward. When `with.version` is omitted, the action installs the `tombi` CLI version that matches the `setup-tombi` release version.
@@ -15,7 +15,7 @@ This is the recommended form from `setup-tombi@v1.1.0` onward. When `with.versio
 ### Install a specific version
 
 ```yaml
-- uses: tombi-toml/setup-tombi@v1.12.9
+- uses: tombi-toml/setup-tombi@v1.12.10
   with:
     version: '1.0.0'
 ```
@@ -23,7 +23,7 @@ This is the recommended form from `setup-tombi@v1.1.0` onward. When `with.versio
 ### Install a version from a lock file
 
 ```yaml
-- uses: tombi-toml/setup-tombi@v1.12.9
+- uses: tombi-toml/setup-tombi@v1.12.10
   with:
     lockfile: 'uv.lock'
 ```
@@ -35,9 +35,9 @@ The checksum examples below are for GitHub-hosted Linux x64 runners (`x86_64-unk
 #### For the archive
 
 ```yaml
-- uses: tombi-toml/setup-tombi@v1.12.9
+- uses: tombi-toml/setup-tombi@v1.12.10
   with:
-    archive-checksum: '5d79cca42574e36a856a8d84b927bdc62ecabbddc4264c2b1e0a905ae0d4023a'
+    archive-checksum: '632201daaf811923bce6a8104da1f4a62fdf2e0a443b840904dc07a73cf39a64'
 ```
 
 <details>
@@ -45,22 +45,22 @@ The checksum examples below are for GitHub-hosted Linux x64 runners (`x86_64-unk
 
 | Target | Archive checksum |
 |--------|----------|
-| `aarch64-apple-darwin` | `1dfba3ac36907f63e501713c2c7bbacd632c55ef3d29c7ab8e12801141b57bf3` |
-| `aarch64-pc-windows-msvc` | `4eeec26b96ddda2823257daa7b00545427b337d655b410728c40d4d77c66535d` |
-| `aarch64-unknown-linux-musl` | `44b1be2f4dc0ba2292e145246328dab234632c2863f4ac06ab36c394656bd74b` |
-| `arm-unknown-linux-gnueabihf` | `204830b046df860424b64dd54fbc302a47fc40d261fa343866c8962b721041b5` |
-| `x86_64-apple-darwin` | `d121e5765d5d3759587f26987578ae422000574b8c8d737c8836c238643f0fe2` |
-| `x86_64-pc-windows-msvc` | `0753b9285a25b6527095ef283a40db938cc1af55372421372f20812f770cc539` |
-| `x86_64-unknown-linux-musl` | `5d79cca42574e36a856a8d84b927bdc62ecabbddc4264c2b1e0a905ae0d4023a` |
+| `aarch64-apple-darwin` | `5eb6e8b18ecfb828964ec1ca51763f6039a760768bdbcc1c458b2b4efd3f183e` |
+| `aarch64-pc-windows-msvc` | `ea82b7665d13bcdaa1205d47d1b4834b912c50d3f445d4a462f0ecb9ee23b2fb` |
+| `aarch64-unknown-linux-musl` | `a168fd635fc52626bd634f7b254e5af51f7847f16a0e21485e572a2433bad4a0` |
+| `arm-unknown-linux-gnueabihf` | `ff08a9af57b462ddac62e2683104b3dce005ae778058fc022d73fb423201cc3a` |
+| `x86_64-apple-darwin` | `87712b8335ecae97fddee2509ddcac3728b876a9292396cafbf8d84cd7883e39` |
+| `x86_64-pc-windows-msvc` | `bb4a3cbe0ea88ac465c20fcfe57ab8b7fb6f82cf7aa584bc74e2e1861083105d` |
+| `x86_64-unknown-linux-musl` | `632201daaf811923bce6a8104da1f4a62fdf2e0a443b840904dc07a73cf39a64` |
 
 </details>
 
 #### For the executable binary
 
 ```yaml
-- uses: tombi-toml/setup-tombi@v1.12.9
+- uses: tombi-toml/setup-tombi@v1.12.10
   with:
-    binary-checksum: '4572d1163114d00d992d6375917164bfa689e38011f8f2b0680a084a8e1145c6'
+    binary-checksum: '2f7069a5ceb374a9847bbcc4ddf4c33c5bd5520fe119e76aeb407d3232bde3f2'
 ```
 
 <details>
@@ -68,13 +68,13 @@ The checksum examples below are for GitHub-hosted Linux x64 runners (`x86_64-unk
 
 | Target | Binary checksum |
 |--------|----------|
-| `aarch64-apple-darwin` | `d8919fcc77c74cdf5c5cffe51a175f31da7b66f5b5c183e5335a492db261066e` |
-| `aarch64-pc-windows-msvc` | `d27311153159c079bb33fdd63081ac63de38325acfe46eaeeeb7ee31057bdf2d` |
-| `aarch64-unknown-linux-musl` | `919f89ca7b0c56d8b9bb46b007366fdd1c15f792d9aba26eaec69bbb818e3bd1` |
-| `arm-unknown-linux-gnueabihf` | `d7e718ca8b02dfcad18e732dd4b92f18732f998b66ce3a6a2a9838fb80af6ab6` |
-| `x86_64-apple-darwin` | `507d8d326ccd4c1b72a3a73cc773f7c9117c87383ab76930c74fc10ab952163d` |
-| `x86_64-pc-windows-msvc` | `9ab318cb29881ac50d4d25c284d2e0f8ccf2c75d3b3e3ffc101cac5af5ca4d44` |
-| `x86_64-unknown-linux-musl` | `4572d1163114d00d992d6375917164bfa689e38011f8f2b0680a084a8e1145c6` |
+| `aarch64-apple-darwin` | `8747b6078788d2f912cc31716584da72f4505cff7df06c74b480f0f06a0d76b4` |
+| `aarch64-pc-windows-msvc` | `cb5ceaff01f12ccbc49e5332e723ce9c9675402bf0c74ab4cf2811557ff4321b` |
+| `aarch64-unknown-linux-musl` | `a870ed4908ebf7dbbd3a6e0c63ed7a62089c76efac788d1c69aeace8d24672a4` |
+| `arm-unknown-linux-gnueabihf` | `7a1fd260190f61a17c5471724c23de746dfb57f223d8dcf540ea00ce485cc8fb` |
+| `x86_64-apple-darwin` | `779e09cadf7dd3b07bd509d15fed754b6493c9149fa82a3fb6d75600f8b93f25` |
+| `x86_64-pc-windows-msvc` | `05222cc5c4b9d7a33fda2ba4454c64301c02e6c0ca994b720efc79bb579ce06e` |
+| `x86_64-unknown-linux-musl` | `2f7069a5ceb374a9847bbcc4ddf4c33c5bd5520fe119e76aeb407d3232bde3f2` |
 
 </details>
 
@@ -86,7 +86,7 @@ The checksum examples below are for GitHub-hosted Linux x64 runners (`x86_64-unk
 Use `enable-cache: true` only when you want to force cache on, for example on self-hosted runners.
 
 ```yaml
-- uses: tombi-toml/setup-tombi@v1.12.9
+- uses: tombi-toml/setup-tombi@v1.12.10
   with:
     enable-cache: true
 ```
@@ -94,7 +94,7 @@ Use `enable-cache: true` only when you want to force cache on, for example on se
 ### Use a custom cache directory
 
 ```yaml
-- uses: tombi-toml/setup-tombi@v1.12.9
+- uses: tombi-toml/setup-tombi@v1.12.10
   with:
     enable-cache: true
   env:
@@ -131,7 +131,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: tombi-toml/setup-tombi@v1.12.9
+      - uses: tombi-toml/setup-tombi@v1.12.10
       - name: Validate TOML files
         run: tombi lint
 ```
